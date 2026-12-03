@@ -25,13 +25,29 @@ const projects = [
       en: "In production for a real client — refined through 10+ design iterations with the studio owner.",
       pt: "Em produção para um cliente real — refinado em mais de 10 rodadas de ajustes de design com o dono do estúdio.",
     },
-    url: "https://studio-pequeno-principe.vercel.app/",
-    domain: "studio-pequeno-principe.vercel.app",
+    url: "https://studiopequenoprincipe.com.br/",
+    domain: "studiopequenoprincipe.com.br",
     accent: "yellow",
     tech: ["React", "Vite", "Tailwind CSS"],
   },
   {
     number: "02",
+    title: "Phox Fertilizantes",
+    description: {
+      en: "Scrollytelling website for a B2B fertilizer company: one immersive chapter per product — AceleraFós, Nanofós, Phormax, AceleraMag and AceleraRaiz — dedicated product pages and a WhatsApp contact flow, with no prices shown, built for agribusiness buyers.",
+      pt: "Site em scrollytelling para uma indústria de fertilizantes B2B: um capítulo imersivo por produto — AceleraFós, Nanofós, Phormax, AceleraMag e AceleraRaiz — páginas próprias de produto e contato por WhatsApp, sem exibição de preços, feito para o comprador do agronegócio.",
+    },
+    outcome: {
+      en: "Full site delivered for a real agribusiness client, with a best-sellers showcase and a fixed scroll progress meter.",
+      pt: "Site completo entregue para um cliente real do agronegócio, com vitrine dos produtos mais vendidos e medidor de progresso de leitura fixo.",
+    },
+    url: "https://phox-fertilizantes.vercel.app/",
+    domain: "phox-fertilizantes.vercel.app",
+    accent: "teal",
+    tech: ["React", "Vite", "Tailwind CSS"],
+  },
+  {
+    number: "03",
     title: "Grupo JIM Saúde e Segurança",
     description: {
       en: "Corporate website for an occupational health & safety company, designed to establish authority, present services clearly and generate quote requests.",
@@ -47,7 +63,7 @@ const projects = [
     tech: ["React", "Vite", "Lucide"],
   },
   {
-    number: "03",
+    number: "04",
     title: "Vilma Concept",
     description: {
       en: "Editorial-style digital experience for a hair artist: portfolio presentation, personal branding and a visual language built to position her as a premium professional.",
@@ -63,7 +79,7 @@ const projects = [
     tech: ["React", "Vite", "Tailwind CSS"],
   },
   {
-    number: "04",
+    number: "05",
     title: "Netinho da Vila",
     description: {
       en: "Direct-response website for drywall and plaster services, with straightforward copy and layout decisions made to drive quote requests.",
@@ -79,7 +95,7 @@ const projects = [
     tech: ["HTML5", "CSS3", "JavaScript"],
   },
   {
-    number: "05",
+    number: "06",
     title: "Artistas de Rua de OZ",
     description: {
       en: "Institutional website for a cultural association in Osasco, highlighting its projects, identity and community participation.",
@@ -386,7 +402,7 @@ function App() {
                 ))}
               </div>
               <div className="hero-meta">
-                <div><strong>05</strong><span>{labels.stat1}</span></div>
+                <div><strong>06</strong><span>{labels.stat1}</span></div>
                 <div><strong>03+</strong><span>{labels.stat2}</span></div>
                 <div><strong>Remote</strong><span>{labels.stat3}</span></div>
               </div>
